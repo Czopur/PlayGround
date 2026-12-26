@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Crownfall — 2D MOBA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <div id="ui">
+    <header class="topbar">
+      <div class="team-score blue"><span class="crest">♛</span><b id="blueScore">0</b></div>
+      <div class="match-title"><span>THE SHATTERED REALM</span><strong id="timer">05:00</strong></div>
+      <div class="team-score red"><b id="redScore">0</b><span class="crest">♜</span></div>
+    </header>
+
+    <aside class="players left">
+      <div class="player active blue"><i>🛡</i><div><b>ARIA</b><span>12 / 1 / 4</span></div><em>WARRIOR</em></div>
+      <div class="player blue"><i>🏹</i><div><b>EDWIN</b><span>8 / 3 / 6</span></div><em>RANGER</em></div>
+    </aside>
+    <aside class="players right">
+      <div class="player red"><i>⚔</i><div><b>VEX</b><span>11 / 2 / 3</span></div><em>BLADE</em></div>
+      <div class="player red"><i>🔥</i><div><b>MORDA</b><span>9 / 4 / 5</span></div><em>MAGE</em></div>
+    </aside>
+
+    <div id="objective"><span>⚜</span><b>DRAGON OF DAWN</b><small>WORLD EVENT</small></div>
+
+    <div id="announcement"></div>
+
+    <section class="bottom-ui">
+      <div class="health-panel">
+        <div class="portrait">♞<span id="level">LV 1</span></div>
+        <div class="vitals">
+          <div class="bar hp"><i id="hpText">720 / 720</i><b id="hpFill"></b></div>
+          <div class="bar mp"><i id="mpText">300 / 300</i><b id="mpFill"></b></div>
+        </div>
+      </div>
+      <div class="abilities">
+        <button id="q" class="ability"><kbd>Q</kbd><span>⚔</span><small>Strike</small></button>
+        <button id="w" class="ability"><kbd>W</kbd><span>🛡</span><small>Guard</small></button>
+        <button id="e" class="ability"><kbd>E</kbd><span>➹</span><small>Lunge</small></button>
+        <button id="r" class="ability ult"><kbd>R</kbd><span>♛</span><small>Royal wrath</small></button>
+      </div>
+      <div class="gold"><span>◉</span><b id="gold">1,240</b></div>
+    </section>
+
+    <div id="controls"><b>MOVE</b><span>WASD / WASD on left side</span><b>ATTACK</b><span>Click · J</span><b>ABILITIES</b><span>Q · W · E · R</span></div>
+    <div id="minimap"><div class="maplane"></div><i class="dot blue d1"></i><i class="dot blue d2"></i><i class="dot red d1"></i><i class="dot red d2"></i><i class="dragon">◆</i></div>
+  </div>
+  <div id="startScreen">
+    <div class="sigil">♛</div>
+    <h1>CROWNFALL</h1>
+    <p>THE SHATTERED REALM</p>
+    <button id="playBtn">ENTER THE ARENA</button>
+    <small>BLUE TEAM — VS — RED TEAM</small>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
